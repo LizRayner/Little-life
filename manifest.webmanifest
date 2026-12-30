@@ -1,0 +1,13 @@
+{
+  "name": "Little Life — Home & Life Organiser",
+  "short_name": "Little Life",
+  "description": "A calm home and life organiser.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f0e9",
+  "theme_color": "#f4f0e9",
+  "icons": [
+    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+  ]
+}
