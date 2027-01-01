@@ -1,0 +1,14 @@
+{
+  "name": "Liz's Planner",
+  "short_name": "Liz's Planner",
+  "description": "A cosy, flexible home and life organiser.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f3ec",
+  "theme_color": "#e9eee5",
+  "icons": [
+    {"src":"icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"}
+  ]
+}
