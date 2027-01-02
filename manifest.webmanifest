@@ -1,13 +1,25 @@
+
 {
-  "name": "Little Life — Home & Life Organiser",
-  "short_name": "Little Life",
-  "description": "A calm home and life organiser.",
+  "name": "Liz's Planner",
+  "short_name": "Liz's Planner",
+  "description": "A cosy, flexible home and life organiser.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f4f0e9",
-  "theme_color": "#f4f0e9",
+  "background_color": "#f7f3ec",
+  "theme_color": "#e9eee5",
   "icons": [
-    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
   ]
 }
